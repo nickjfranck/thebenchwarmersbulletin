@@ -629,6 +629,41 @@
   .po-legend{font-size:11.5px; color:var(--ink-soft); margin-top:6px; font-family:'Oswald', sans-serif; letter-spacing:0.03em;}
   .po-legend .po-mark{margin-left:0; margin-right:3px;}
   .status.doubt{background:#e9cdb9; color:#8a3b12;}
+
+  .scenario-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    column-gap:30px;
+  }
+  .scenario-card{
+    padding:14px 0;
+    border-top:1px dotted var(--rule-light);
+  }
+  .scenario-card:nth-child(even){
+    border-left:1px solid var(--rule-light);
+    padding-left:30px;
+  }
+  .scenario-card:nth-child(1), .scenario-card:nth-child(2){border-top:none; padding-top:0;}
+  .scenario-card h3{
+    font-family:'Fraunces', serif;
+    font-size:19px;
+    font-weight:600;
+    margin:0 0 2px;
+  }
+  .scenario-status{
+    font-family:'Oswald', sans-serif;
+    font-size:11px;
+    letter-spacing:0.03em;
+    color:var(--ink-soft);
+    font-style:italic;
+    margin-bottom:6px;
+  }
+  .scenario-card .rank-blurb{margin-top:4px;}
+  @media (max-width: 860px){
+    .scenario-grid{grid-template-columns:1fr;}
+    .scenario-card:nth-child(even){border-left:none; padding-left:0;}
+    .scenario-card:nth-child(2){border-top:1px dotted var(--rule-light); padding-top:14px;}
+  }
 </style>
 </head>
 <body>
@@ -636,7 +671,7 @@
   <div class="sheet">
 
     <div class="dateline">
-      <span contenteditable="true">Week 12 Edition &middot; Dec. 3, 2026</span>
+      <span contenteditable="true">Week 13 Edition &middot; Dec. 10, 2026</span>
       <span contenteditable="true">Price: Optimism (For Now)</span>
     </div>
 
@@ -647,7 +682,7 @@
     </div>
 
     <div class="subline">
-      <span contenteditable="true">Vol. 1, No. 12 — Week 12</span>
+      <span contenteditable="true">Vol. 1, No. 13 — Week 13</span>
       <span contenteditable="true">League of Extraordinary Devils</span>
       <span contenteditable="true">Reported by the Commissioner's Office</span>
     </div>
@@ -658,28 +693,28 @@
       <div class="col">
         <div class="flag">Headlines</div>
         <div class="headline-item">
-          <h4 contenteditable="true">Justin Clinches Playoff Berth, Keeps Bye Within Reach</h4>
-          <div class="sub" contenteditable="true">Nick slides outside the playoff picture despite a monster day from Hubbard.</div>
+          <h4 contenteditable="true">Nick Rolls to Blowout, Vaults Into Playoff Spot</h4>
+          <div class="sub" contenteditable="true">Rebecca's loss locks up a top-3 pick.</div>
         </div>
         <div class="headline-item">
-          <h4 contenteditable="true">Corum, Bijan, Stroud Fuel Jordan</h4>
-          <div class="sub" contenteditable="true">Matt stays in the field, but his QB room is in trouble.</div>
+          <h4 contenteditable="true">Charlie Plays Spoiler in Trap-Game Win</h4>
+          <div class="sub" contenteditable="true">Jordan drops out of a playoff spot.</div>
         </div>
         <div class="headline-item">
-          <h4 contenteditable="true">Stevenson, Hampton Lift Suekoff to a Win He Didn't Need</h4>
-          <div class="sub" contenteditable="true">Ross drops a fifth straight as injuries sink his season.</div>
+          <h4 contenteditable="true">Gembo Posts Week's Top Score, Keeps Playoff Hopes Alive</h4>
+          <div class="sub" contenteditable="true">Suekoff inches closer to the No. 1 pick.</div>
         </div>
         <div class="headline-item">
-          <h4 contenteditable="true">Parker Wins Eighth Straight, Clinches Playoff Berth</h4>
-          <div class="sub" contenteditable="true">Rebecca inches closer to a top draft pick.</div>
+          <h4 contenteditable="true">Parker Wins Ninth Straight, Takes Control of Division</h4>
+          <div class="sub" contenteditable="true">Justin's dud leaves his bye hopes needing help.</div>
         </div>
         <div class="headline-item">
-          <h4 contenteditable="true">Robby Clinches Playoff Berth, Closes In on Division Crown</h4>
-          <div class="sub" contenteditable="true">Charlie's playoff run ends with a thud.</div>
+          <h4 contenteditable="true">Matt Takes Control of His Playoff Destiny</h4>
+          <div class="sub" contenteditable="true">Robby fails to clinch the division and slips in the bye race.</div>
         </div>
         <div class="headline-item">
-          <h4 contenteditable="true">Gibbs Hands Gembo a Playoff Lifeline</h4>
-          <div class="sub" contenteditable="true">Borovay clinches the division but loses his grip on a first-round bye.</div>
+          <h4 contenteditable="true">Borovay Stays on Pace for the Top Seed</h4>
+          <div class="sub" contenteditable="true">Ross scores the week's fewest points once again.</div>
         </div>
 
         <div class="flag red" style="margin-top:10px;">League Standings</div>
@@ -688,10 +723,10 @@
           <table class="standings">
             <thead><tr><th>Team</th><th>W-L</th></tr></thead>
             <tbody>
-              <tr><td><span contenteditable="true">Fat JaMarcus Russell (Justin)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">9-3</td></tr>
-              <tr><td><span contenteditable="true">Unsolicited Dak Pics (Parker)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">9-3</td></tr>
-              <tr><td contenteditable="true">Get Griddy With It (Nick)</td><td contenteditable="true">6-6</td></tr>
-              <tr><td><span contenteditable="true">The Hurts Locker (Rebecca)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">2-10</td></tr>
+              <tr><td><span contenteditable="true">Unsolicited Dak Pics (Parker)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">10-3</td></tr>
+              <tr><td><span contenteditable="true">Fat JaMarcus Russell (Justin)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">9-4</td></tr>
+              <tr><td><span contenteditable="true">Get Griddy With It (Nick)</span><span class="po-mark cur" title="Currently in playoff position">&#9675;</span></td><td contenteditable="true">7-6</td></tr>
+              <tr><td><span contenteditable="true">The Hurts Locker (Rebecca)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">2-11</td></tr>
             </tbody>
           </table>
         </div>
@@ -700,10 +735,10 @@
           <table class="standings">
             <thead><tr><th>Team</th><th>W-L</th></tr></thead>
             <tbody>
-              <tr><td><span contenteditable="true">Baker's Bunch (Robby)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">9-3</td></tr>
-              <tr><td><span contenteditable="true">Jayden's Mambo No. 4s (Jordan)</span><span class="po-mark cur" title="Currently in playoff position">&#9675;</span></td><td contenteditable="true">7-5</td></tr>
-              <tr><td><span contenteditable="true">DAMNNN Daniel!! (Matt)</span><span class="po-mark cur" title="Currently in playoff position">&#9675;</span></td><td contenteditable="true">7-5</td></tr>
-              <tr><td><span contenteditable="true">BRICKED4BRANDONAUBREY (Charlie)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">4-8</td></tr>
+              <tr><td><span contenteditable="true">Baker's Bunch (Robby)</span><span class="po-mark in" title="Clinched playoff berth">&#9679;</span></td><td contenteditable="true">9-4</td></tr>
+              <tr><td><span contenteditable="true">DAMNNN Daniel!! (Matt)</span><span class="po-mark cur" title="Currently in playoff position">&#9675;</span></td><td contenteditable="true">8-5</td></tr>
+              <tr><td contenteditable="true">Jayden's Mambo No. 4s (Jordan)</td><td contenteditable="true">7-6</td></tr>
+              <tr><td><span contenteditable="true">BRICKED4BRANDONAUBREY (Charlie)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">5-8</td></tr>
             </tbody>
           </table>
         </div>
@@ -712,10 +747,10 @@
           <table class="standings">
             <thead><tr><th>Team</th><th>W-L</th></tr></thead>
             <tbody>
-              <tr><td><span contenteditable="true">Mahomes Depot (Borovay)</span><span class="po-mark bye" title="Clinched division">&#9733;</span></td><td contenteditable="true">9-3</td></tr>
-              <tr><td contenteditable="true">The Idea of BO-lieve (Gembo)</td><td contenteditable="true">5-7</td></tr>
-              <tr><td><span contenteditable="true">Barking up the Wrong Tree (Ross)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">3-9</td></tr>
-              <tr><td><span contenteditable="true">Breece Yourselves (Suekoff)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">2-10</td></tr>
+              <tr><td><span contenteditable="true">Mahomes Depot (Borovay)</span><span class="po-mark bye" title="Clinched division">&#9733;</span></td><td contenteditable="true">10-3</td></tr>
+              <tr><td contenteditable="true">The Idea of BO-lieve (Gembo)</td><td contenteditable="true">6-7</td></tr>
+              <tr><td><span contenteditable="true">Barking up the Wrong Tree (Ross)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">3-10</td></tr>
+              <tr><td><span contenteditable="true">Breece Yourselves (Suekoff)</span><span class="po-mark out" title="Eliminated">&#10005;</span></td><td contenteditable="true">2-11</td></tr>
             </tbody>
           </table>
         </div>
@@ -725,90 +760,90 @@
         <div class="stock-item">
           <span class="stock-arrow up">&#9650;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Omarion Hampton (Suekoff)</span>
-            <span class="stock-note" contenteditable="true">Rushed for 294 yards and 2 TDs over the last 3 weeks, including 100 yards and a score this week.</span>
+            <span class="stock-name" contenteditable="true">Justin Jefferson (Nick)</span>
+            <span class="stock-note" contenteditable="true">Averaging over 9 catches and 113 yards a game in the 4 games since Kirk Cousins arrived.</span>
           </span>
         </div>
         <div class="stock-item">
           <span class="stock-arrow up">&#9650;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Emmett Johnson (Justin)</span>
-            <span class="stock-note" contenteditable="true">Taking full advantage of being the No. 1 RB with 278 rushing yards and 4 total TDs over the last 3 weeks.</span>
+            <span class="stock-name" contenteditable="true">Rome Odunze (Rebecca)</span>
+            <span class="stock-note" contenteditable="true">Finally breaking out, with 11 catches for 216 yards and 4 TDs over the last 2 weeks.</span>
           </span>
         </div>
         <div class="stock-item">
           <span class="stock-arrow up">&#9650;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Blake Corum (Jordan)</span>
-            <span class="stock-note" contenteditable="true">Taking over the lead back role in LA with 284 rushing yards and 2 TDs over the last 2 weeks, and a TD in 7 straight games.</span>
+            <span class="stock-name" contenteditable="true">Cam Ward (Charlie)</span>
+            <span class="stock-note" contenteditable="true">Something has clicked, with over 260 passing yards a game and 8 total TDs over the last 3 weeks.</span>
           </span>
         </div>
         <div class="stock-item">
           <span class="stock-arrow down">&#9660;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Chase Brown (Ross)</span>
-            <span class="stock-note" contenteditable="true">33 rushing yards combined over the last 2 weeks, and just 3 TDs all season.</span>
+            <span class="stock-name" contenteditable="true">Luther Burden (Jordan)</span>
+            <span class="stock-note" contenteditable="true">Averaging fewer than 30 yards a game over the last 3 weeks and hasn't scored a TD since Week 9.</span>
           </span>
         </div>
         <div class="stock-item">
           <span class="stock-arrow down">&#9660;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Jaylen Warren (Nick)</span>
-            <span class="stock-note" contenteditable="true">Just 89 rushing yards and 0 TDs over the last 3 weeks.</span>
+            <span class="stock-name" contenteditable="true">Trevor Lawrence (Robby)</span>
+            <span class="stock-note" contenteditable="true">A rough 3 weeks, with just 1 touchdown pass against 5 interceptions.</span>
           </span>
         </div>
         <div class="stock-item">
           <span class="stock-arrow down">&#9660;</span>
           <span>
-            <span class="stock-name" contenteditable="true">Jordan Love (Parker)</span>
-            <span class="stock-note" contenteditable="true">Going through his worst stretch, averaging under 215 passing yards over the past 2 weeks with just 2 TDs and 3 INTs.</span>
+            <span class="stock-name" contenteditable="true">DJ Moore (Parker)</span>
+            <span class="stock-note" contenteditable="true">Back on the list, with just 6 catches for 50 yards over the last 2 weeks.</span>
           </span>
         </div>
 
-        <div class="flag red" style="margin-top:10px;">Week 13 Injury Report</div>
+        <div class="flag red" style="margin-top:10px;">Week 14 Injury Report</div>
         <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true">Nothing ruins a Sunday morning lineup card faster than this list. Check it twice.</div>
         <table class="injury">
           <thead><tr><th>Player</th><th>Status</th><th>Note</th></tr></thead>
           <tbody>
             <tr>
-              <td contenteditable="true">Kenneth Walker (Jordan)</td>
+              <td contenteditable="true">Brock Bowers (Borovay)</td>
               <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Groin. On track to play after missing the previous 3 games.</td>
+              <td contenteditable="true">Missed the last 2 games with an ankle injury. Expected to play.</td>
             </tr>
             <tr>
-              <td contenteditable="true">Joe Burrow (Robby)</td>
+              <td contenteditable="true">Jayden Daniels (Jordan)</td>
               <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Ankle. Likely to play.</td>
+              <td contenteditable="true">Ankle injury. Limited in practice this week. Expected to play.</td>
+            </tr>
+            <tr>
+              <td contenteditable="true">Matthew Golden (Robby)</td>
+              <td><span class="status quest" contenteditable="true">Questionable</span></td>
+              <td contenteditable="true">Ankle injury. Limited in practice. Expected to play.</td>
             </tr>
             <tr>
               <td contenteditable="true">Christian Watson (Parker)</td>
               <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Concussion. In the concussion protocol.</td>
+              <td contenteditable="true">Rib injury. Limited in practice. Expected to play.</td>
             </tr>
             <tr>
-              <td contenteditable="true">Bhayshul Tuten (Justin)</td>
+              <td contenteditable="true">Ollie Gordon (Suekoff)</td>
               <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Ankle/foot. Missed this past game.</td>
+              <td contenteditable="true">Ankle injury. Limited in practice. Game-time decision.</td>
             </tr>
             <tr>
-              <td contenteditable="true">Kyren Williams (Charlie)</td>
-              <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Toe. Limited in practice.</td>
+              <td contenteditable="true">Jahmyr Gibbs (Gembo)</td>
+              <td><span class="status doubt" contenteditable="true">Doubtful</span></td>
+              <td contenteditable="true">Ankle injury. Did not participate in practice.</td>
             </tr>
             <tr>
-              <td contenteditable="true">Justin Herbert (Rebecca)</td>
-              <td><span class="status quest" contenteditable="true">Questionable</span></td>
-              <td contenteditable="true">Concussion. In the concussion protocol.</td>
-            </tr>
-            <tr>
-              <td contenteditable="true">Tyler Shough (Borovay)</td>
+              <td contenteditable="true">Michael Penix Jr. (Ross)</td>
               <td><span class="status out" contenteditable="true">Out</span></td>
-              <td contenteditable="true">Shoulder. Could be out up to 6 weeks.</td>
+              <td contenteditable="true">Placed on IR with a shoulder injury. Likely out for the season.</td>
             </tr>
             <tr>
-              <td contenteditable="true">Deshaun Watson (Matt)</td>
+              <td contenteditable="true">David Montgomery (Matt)</td>
               <td><span class="status out" contenteditable="true">Out</span></td>
-              <td contenteditable="true">Knee. Out for the season.</td>
+              <td contenteditable="true">Just placed on IR with a foot injury. Done for the year.</td>
             </tr>
           </tbody>
         </table>
@@ -820,54 +855,54 @@
       </div>
 
       <div class="col headline-story">
-        <div class="flag red">Week 12 Recap</div>
-        <h2 contenteditable="true">Turkey Day Feast: Playoff Spots Clinched, Hopes Stuffed, and Gembo Carves Up the Division Leader</h2>
-        <div class="byline" contenteditable="true">By the League Newsroom &middot; Week 12 Edition</div>
+        <div class="flag red">Week 13 Recap</div>
+        <h2 contenteditable="true">Down to the Wire: Spoilers Strike, Parker Rolls On, and the Playoff Picture Gets Messy</h2>
+        <div class="byline" contenteditable="true">By the League Newsroom &middot; Week 13 Edition</div>
         <div class="recap-body">
-          <p contenteditable="true">Welcome back. The writers took Thanksgiving week off, so this is technically the Week 12 edition, and just two weeks remain in the regular season. Justin, Parker, Robby and Borovay have all clinched playoff spots, and Borovay has also clinched the Paul Crewe Division. Rebecca, Charlie, Ross and Suekoff have been eliminated, which leaves Nick, Matt, Jordan and Gembo fighting for the final two playoff spots.</p>
-          <p contenteditable="true">Thanksgiving week served up plenty of helpings. The upset of the week belonged to Gembo, who rode a monster day from Jahmyr Gibbs past Borovay. Borovay still clinched the Paul Crewe Division, but the loss kept him from locking up a first-round bye. He now sits in a four-way tie at 9-3 with Justin, Parker and Robby for the two byes, holding the top seed on total points. All three of his rivals took care of business. Justin got a Thanksgiving to remember from Joe Milton after benching Matthew Stafford, Parker stretched his winning streak to eight behind a three-touchdown day from Javonte Williams, and Robby's big guns, led by DeVonta Smith's 200 yards, showed up at the right time.</p>
-          <p contenteditable="true">The race for the final two playoff spots is tight. Jordan beat Matt in the closest game of the week, and the two now hold the fifth and sixth seeds at 7-5. Matt is still just one game ahead of Nick, who couldn't get past Justin, and he has a quarterback problem with Deshaun Watson on injured reserve and Brock Purdy's ankle in question. Gembo is still alive, but only just. At the other end of the standings, Charlie is out after Robby's win, and Suekoff's win over Ross may have cost him ground in the race for the No. 1 pick. Rebecca, who fell to Parker, is right there with him. Two weeks to go.</p>
+          <p contenteditable="true">Just one week left. Nobody new clinched a playoff spot in Week 13, and Borovay is still the only team to wrap up a division title. Parker and Borovay currently sit in the first-round bye positions, but neither is locked in, and the other two division titles are still wide open. Nick has moved into the sixth playoff spot, and Jordan has dropped from fifth to seventh, which puts him out of the playoff picture heading into the final week.</p>
+          <p contenteditable="true">At the top of the standings, the biggest swing belonged to Parker, who beat Justin for his ninth straight win and took control of the Shane Falco Division. Justin, who failed to reach 100 points, now needs help to get the division and the bye. Borovay stayed on pace for the No. 1 seed with a low-scoring win over Ross, with Kedon Slovis of all people leading the way. The Bobbie Miles Division was a different story. Robby had the chance to clinch it and instead lost the closest game of the week to Matt, slipping a game back in the bye race and leaving the division title unsettled heading into the final week.</p>
+          <p contenteditable="true">The bubble is where things got messy. Matt's win gave him control of his own playoff destiny, and Nick vaulted into the sixth spot with a blowout of Rebecca. Charlie played the spoiler to perfection against Jordan, who tumbled out of a playoff spot and now needs help. Gembo posted the highest score of the week to keep his long-shot hopes alive. At the bottom, Rebecca and Suekoff both secured top-3 picks, and the race for No. 1 is on. One week left, and almost everything is still on the line.</p>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Justin's Milton-Over-Stafford Call Pays Off</div>
-          <p contenteditable="true">Justin made the call to bench Matthew Stafford for Joe Milton, and boy, did it pan out. Milton had a Thanksgiving to remember, throwing for 330-plus yards and four touchdowns (against the Cowboys defense, but we'll let that slide). Stafford, meanwhile, threw for a season-low 140 yards and an interception. Good bench, Justin. Jaxon Smith-Njigba topped 100 yards for the ninth time this year and found the end zone for the 11th time. Caleb Williams added a season-high 345 yards and two scores. Justin clinches a playoff berth, stays in the division race and keeps the first-round bye in play. Final: Justin.</p>
-          <p contenteditable="true" style="margin-top:12px;">Nick needed this one. Chuba Hubbard ran for a season-high 198 yards and three touchdowns, and it still wasn't enough. Josh Allen failed to find the end zone for the first time this year and has just four touchdowns over the last three weeks. With Drake Maye already out for the year, there is no help behind him. Nick now sits just outside the playoff picture with two games left. He needs an Allen bounce-back.</p>
+          <div class="rank-team" contenteditable="true">Nick's Receivers Finally Click</div>
+          <p contenteditable="true">When Nick needed it most, he came through with one of the blowouts of the week. He beat his older sister for the second time this year and vaulted into a playoff spot. Justin Jefferson set the tone. No one is happier to see Kirk Cousins back in Minnesota, and Jefferson turned in his best game since Cousins left, with a season-high 13 catches for 219 yards and a touchdown. The rest of the receiving group is finally clicking, too. Drake London added eight catches for 88 yards and a score, and Tetairoa McMillan had five for 94 and a touchdown. Add Josh Allen and the emergence of Tyler Allgeier, who ran for 141 yards and a touchdown, and Nick is getting hot just as the playoffs approach. Final: Nick.</p>
+          <p contenteditable="true" style="margin-top:12px;">The loss secures Rebecca a top-3 pick, and she remains in the running for No. 1. The strange part is how good the roster looks. Rome Odunze is making his case to be a keeper, with 11 catches for 200-plus yards and four touchdowns over the last two weeks. Bryce Young is knocking on the door as a top-10 fantasy QB, and Malik Nabers is still on the roster. For a team with just two wins, Rebecca has some real keeper decisions to make this offseason.</p>
           <div class="matchup-byline" contenteditable="true">— Colin Audible</div>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Jordan Edges Matt in Week's Closest Game</div>
-          <p contenteditable="true">Every season has a Sunday where a team decides who it wants to be, and for Jordan, this was it. His squad has been one of the highest scorers in the league all year, yet consistency has been a stranger, so a win over Matt this late feels like a deep breath after a long hold. It was the closest matchup of the week, too, which only made the exhale sweeter. With Kenneth Walker out again, Jordan has leaned on Blake Corum, who has quietly taken over the Rams backfield. Corum rushed for a season-high 184 yards and has found the end zone in seven straight games. Bijan Robinson added 151 yards and a touchdown, and C.J. Stroud, a top-five fantasy quarterback all year, threw for 346 yards and two more scores. Jordan is one step closer to January, where anything can happen.</p>
-          <p contenteditable="true" style="margin-top:12px;">Matt did not go quietly. Bucky Irving has been a revelation, and he ran for 144 yards and two more touchdowns to push past 1,000 on the year, with 10 touchdowns to go with it. The loss does not end Matt's season, and he still sits one game ahead of the seventh seed, Nick, with two to play. The real storm clouds are at quarterback. Deshaun Watson was just placed on injured reserve and is done for the year, and Brock Purdy missed this week with an ankle injury. If Purdy can't go, Matt will be stitching together a combination of Mac Jones and Mason Rudolph, and that is not how anyone wants to chase a playoff spot.</p>
+          <div class="rank-team" contenteditable="true">Charlie Finds a Keeper in Cam Ward</div>
+          <p contenteditable="true">Charlie's playoff hopes are gone, but he has embraced the role of spoiler, and he played it perfectly here. We flagged this as a trap game for Jordan in the preview, and it played out just that way. The win was only part of the story. Cam Ward looks like a young keeper at quarterback, having thrown for more than 230 yards and at least two touchdowns in five straight games. Jonah Coleman may be a gem, too. The rookie ran for 90 yards and a touchdown and has taken charge of the Denver rushing attack. Kirk Cousins chipped in a season-high 382 yards. Charlie gets another shot at playing spoiler in the final week.</p>
+          <p contenteditable="true" style="margin-top:12px;">For Jordan, the timing could not have been worse. He failed to crack 100 for just the second time this season, and the loss drops him out of a playoff spot. Jayden Daniels getting hurt again was enough to sink him on its own. Kenneth Walker returned from a three-week absence and found the end zone, but it wasn't enough to cover for the pedestrian days from Bijan Robinson and C.J. Stroud, who had his worst fantasy game of the season.</p>
           <div class="matchup-byline" contenteditable="true">— Frank Lee Hurtz</div>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Suekoff Wins, Loses the Race to the Bottom</div>
-          <p contenteditable="true">Congratulations to Suekoff, who won a game between the two lowest-scoring teams in the league and, in doing so, hurt his own chances at the No. 1 pick. We have to talk about his running backs, because they went off. Rhamondre Stevenson racked up a season-high 109 yards on 18 carries and scored four total touchdowns. Omarion Hampton is finally doing what Suekoff hoped he would do from the jump, posting 100 yards and a score. Over the last three games, Hampton has 294 yards and two touchdowns, after managing just 369 rushing yards through the first eight weeks. It is too little, too late for this year, but it is something to build on for next.</p>
-          <p contenteditable="true" style="margin-top:12px;">Ross has to be about over this year. He has now lost five straight, and injuries have plagued him all season, from AJ Brown to Ladd McConkey to Saquon Barkley. It has not been pretty. Dak Prescott did have a great Thanksgiving, throwing for 291 yards and two touchdowns with another score on the ground. Anthony Richardson even provided a spark in his first start, throwing for 198 yards and rushing for a touchdown. Ross had the quarterbacks. He just ran out of everything else.</p>
+          <div class="rank-team" contenteditable="true">Gembo's Supporting Cast Steals the Show</div>
+          <p contenteditable="true">The highest-scoring team of the week belonged to Gembo, who keeps his incredibly slim playoff hopes alive. The odds remain the longest of long shots, but he could not have asked for a better week to stay in the conversation. His team was so locked in that Jahmyr Gibbs was only his fifth-highest scorer. Tommy DeVito was showing out, throwing for 265 yards and two touchdowns. Pat Bryant hauled in a season-high eight catches for 115 yards and two scores, and Carnell Tate had his best game of the year, piling up 187 yards and a touchdown.</p>
+          <p contenteditable="true" style="margin-top:12px;">The loss secures Suekoff a top-3 pick and moves him a step closer to No. 1. He nearly beefed it by winning last week, but he got back on track this week. Baker Mayfield did turn in his best game of the year, throwing for 234 yards and scoring twice. Aaron Jones is quietly having a solid season and has now hit pay dirt in four straight games, and KC Concepcion is carving out a nice role with three catches for 84 yards and a touchdown. But a lack of firepower all year has Suekoff positioned for the top pick.</p>
           <div class="matchup-byline" contenteditable="true">— Ivana Blitz</div>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Parker's Backs Power Win No. 8</div>
-          <p contenteditable="true">Parker's win streak is now at eight. He clinches a playoff spot, ties for the division lead and keeps a first-round bye in play. It came on the backs of his running backs again. Javonte Williams topped 100 total yards and scored three touchdowns on Thanksgiving. Christian McCaffrey added 80-plus yards and a score. The ground game carried the team on a day when Jordan Love (198 yards, a touchdown, two interceptions) was not at his best and Jared Goff (313 yards, a touchdown, an interception) was merely average. The Vikings D/ST (a touchdown, three interceptions, three sacks) continues to be a weapon. That was enough to take down one of the worst teams in the league. Final: Parker.</p>
-          <p contenteditable="true" style="margin-top:12px;">Rebecca stays in the running for the No. 1 pick and is a step closer to a top-two selection. She did get great showings from Rome Odunze (a season-high six catches for 87 yards and two touchdowns) and Bryce Young, who was great again with 304 yards and two scores. She does have a few building blocks for next year, and some tough choices to make between Malik Nabers, Rome Odunze, Jeremiyah Love and Bryce Young. A small light in a tough season.</p>
+          <div class="rank-team" contenteditable="true">From 1-3 to the Driver's Seat for Parker</div>
+          <p contenteditable="true">Parker keeps on rolling. He has now won nine straight, taken control of the division lead and put himself in the driver's seat for a first-round bye. It is quite a turnaround for a team that finished as the runner-up last year and then started this season 1-3. Parker did it despite down games from Javonte Williams and George Pickens. Christian McCaffrey once again topped 130 yards and hit pay dirt, and Jordan Love had one of his best games of the year, throwing for 344 yards and three touchdowns. Love and Christian Watson (four catches, 103 yards and a touchdown) look completely dialed in. Final: Parker.</p>
+          <p contenteditable="true" style="margin-top:12px;">In a game with the division title and top playoff positioning on the line, Justin never showed up. He failed to hit 100 points for just the second time this year. Caleb Williams did his job with three touchdowns, and Travis Etienne ran for a season-high 118 yards, but the rest of the team came up empty. After a monster Thanksgiving, Joe Milton crashed back to earth with just 155 yards and two interceptions. Even wilder, Jaxon Smith-Njigba was held to a season-low two catches for 32 yards against one of the worst defenses in the league. Justin still has a shot at the division and the bye, but now he needs some help to get there.</p>
           <div class="matchup-byline" contenteditable="true">— Colin Audible</div>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Robby's Big Guns Show Up at the Right Time</div>
-          <p contenteditable="true">There is a moment in every season when a team stops surviving and starts thundering, and Robby has reached it at precisely the right time. His squad is healthy, the big guns are showing up, and the result is a clinched playoff berth, a tightening grip on the division title and a real shot at a first-round bye. DeVonta Smith had himself a field day, going off for 200 yards and two scores. Jonathan Taylor turned in his best game of the season, topping 100 rushing yards for the first time this year and finding pay dirt twice. Zay Flowers chipped in five catches, 110 yards and a touchdown, also his best game with Jacoby Brissett. For once, Robby did not have to lean on Joe Burrow and Trevor Lawrence, though both turned in solid games anyway.</p>
-          <p contenteditable="true" style="margin-top:12px;">For Charlie, the curtain falls. His playoff run ends with a thud after four straight losses, and his team ran cold when it mattered most. The up-and-down play of Isaiah Likely and the lessened role of Kyren Williams did the damage. There is a silver lining, though, because Charlie may have found his long-term keeper at quarterback in Cam Ward, who has been terrific over the last four games, averaging better than 250 passing yards with nine touchdowns. It is the kind of seed that grows into a spring.</p>
+          <div class="rank-team" contenteditable="true">Purdy Makes His MVP Case in Matt's Win</div>
+          <p contenteditable="true">In the closest matchup of the week, Matt did exactly what a team with a playoff spot in sight must do, and he took control of his own destiny with a win. Brock Purdy is making a real case for league MVP, throwing for more than 300 yards and four touchdowns. Ja'Marr Chase was right there with him, hauling in 12 catches for 172 yards for his fourth game of 10 or more receptions. Add Bucky Irving, who piled up 115-plus total yards and a score, and those three were enough to cover for a fairly poor day from the rest of the roster.</p>
+          <p contenteditable="true" style="margin-top:12px;">This was a very winnable game for Robby, and it stings. He failed to clinch the division and now sits a game back in the race for a first-round bye. With Jonathan Taylor and Ashton Jeanty both on bye, he needed his quarterbacks to show out, and neither did. For the first time this season, Joe Burrow failed to find the end zone, and a single touchdown from him would have won the game. Trevor Lawrence did not fare much better, tossing a season-high three interceptions. There was one bright spot, though. Matthew Golden (six catches, 136 yards and a touchdown) is a beast.</p>
           <div class="matchup-byline" contenteditable="true">— Frank Lee Hurtz</div>
         </div>
 
         <div class="recap-minor">
-          <div class="rank-team" contenteditable="true">Gembo Pulls Off the Upset of the Week</div>
-          <p contenteditable="true">The upset of the week belongs to Gembo, who keeps his incredibly slim playoff hopes alive by taking down Borovay. It is a long shot, but he has won four of his last five and put himself firmly in the hunt. The explanation is one name. Jahmyr Gibbs, the top fantasy player by a wide margin, rushed for 205 yards, added 47 through the air and found the end zone three times. Gembo does not win this game without him. Carnell Tate (eight catches, 141 yards) has been great the past few weeks, but the rest of the roster has not, including Bo Nix, who managed 169 yards and two interceptions. Yikes.</p>
-          <p contenteditable="true" style="margin-top:12px;">Borovay still clinched the division title despite the loss, but it kept him from locking up a first-round bye. He is now in a four-way tie for the two byes, though he holds the top seed on total points. Call it a blip. Patrick Mahomes had an uncharacteristically bad game, throwing for just 174 yards and no touchdowns. With Ross and Suekoff, two of the league's basement dwellers, up next, he should roll to that bye. The bigger question is quarterback. Tyler Shough has a shoulder injury and is out for up to six weeks, and Aaron Rodgers was just released. Borovay has no other QB on the roster.</p>
+          <div class="rank-team" contenteditable="true">Kedon Slovis, of All People, Delivers for Borovay</div>
+          <p contenteditable="true">Borovay maintained his pace for the top seed with a low-scoring win over Ross. The division was already his, but the win moves him a step closer to locking up the No. 1 seed. And the star of the week? Kedon Slovis. Yes, really. The Arizona quarterback threw for 300-plus yards and three touchdowns, which is not a sentence anyone expected to write about Borovay's week. CeeDee Lamb continued his tear with 99 yards and a touchdown, and has now scored in four of the last five games. Josh Downs had his best day since joining the Chiefs, catching eight passes for 86 yards, which would be a welcome late-season and playoff boost for Borovay.</p>
+          <p contenteditable="true" style="margin-top:12px;">Once again, Ross was the lowest-scoring team of the week, a line we have now written more than once. Roughly 75 percent of his total points came from just three players, and they arrived a bit too late to matter. Saquon Barkley had his best game of the year, topping 100 yards for the first time and finding the end zone twice. Zach Charbonnet also had his best game, rushing for 111 yards and two scores. Ladd McConkey topped the century mark for the first time too, hauling in six catches for 112 yards. It is a nice trio to look back on, but the season is long gone. Ross is locked into a top-3 pick and could go as high as No. 1.</p>
           <div class="matchup-byline" contenteditable="true">— Ivana Blitz</div>
         </div>
       </div>
@@ -876,70 +911,70 @@
 
     <!-- ROW 2: Power Rankings (full width) -->
     <div class="full-row">
-      <div class="flag">Week 12 Power Rankings</div>
-      <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true">Two weeks left, and every team has something on the line, whether it's a division title, a first-round bye, a playoff spot or the No. 1 pick. Here's what's at stake for all twelve.</div>
+      <div class="flag">Week 13 Power Rankings</div>
+      <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true">As the regular season winds down, it's time to hand out some hardware. Here is each team's season MVP and its biggest bust.</div>
       <ol class="rank-grid-2col">
         <li class="rank-item">
           <span class="rank-num">1</span>
-          <span class="rank-move up">&#9650;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Unsolicited Dak Pics (Parker)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 9-3, PPG: 132.8, Streak: W8</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Division and a bye:</span> Both are on the line, and Justin is standing in the way this week. Win it, and Parker owns the Shane Falco Division and a week off in the playoffs.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 10-3, PPG: 132.6, Streak: W9</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Christian McCaffrey has been the engine of this team all year, and he sits as the No. 3 running back in total points. <span class="verdict">Bust:</span> DJ Moore. Between injuries that kept coming and going and no consistency when he did play, Parker never knew which version he'd get.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">2</span>
-          <span class="rank-move down">&#9660;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Mahomes Depot (Borovay)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 9-3, PPG: 138.3, Streak: L1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Driver's seat:</span> The division is locked up, and a first-round bye is his to lose. Win out and he can rest, heal and stare at the bracket while everyone else scrambles.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 10-3, PPG: 135.9, Streak: W1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> CeeDee Lamb leads the league with 100 catches, and he has been the steady hand in the passing game from start to finish. <span class="verdict">Bust:</span> Brian Thomas Jr. has just two touchdowns this year and hasn't had a game with more than three catches or 40 yards, which is a tough return on this much hype.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">3</span>
-          <span class="rank-move up">&#9650;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Baker's Bunch (Robby)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 9-3, PPG: 133.9, Streak: W3</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Clinch chance:</span> A win clinches the division, and so does a loss by Jordan or Matt, so he's got more ways to get there than anyone. A bye is also still in reach if things break right.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 9-4, PPG: 132.0, Streak: L1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Joe Burrow is the No. 1 fantasy quarterback and leads the league with 30 touchdown passes, so this one wasn't close. <span class="verdict">Bust:</span> Jeremiyah Love. Robby took the rookie running back with the No. 2 pick, but he was too inconsistent to count on, and Robby eventually traded him away.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">4</span>
-          <span class="rank-move down">&#9660;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Fat JaMarcus Russell (Justin)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 9-3, PPG: 133.3, Streak: W1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Division and a bye:</span> Same prize as Parker, and the two meet head-to-head to settle it. Somebody gets the keys to the division, and somebody gets a lot more stress in Week 14.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 9-4, PPG: 130.4, Streak: L1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Jaxon Smith-Njigba leads all receivers in touchdowns, and Justin's whole offense runs through him. <span class="verdict">Bust:</span> TreVeyon Henderson. One touchdown back in Week 2, never took control of the New England backfield, and then he got hurt.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">5</span>
           <span class="rank-move up">&#9650;1</span>
           <span>
-            <div class="rank-team" contenteditable="true">Jayden's Mambo No. 4s (Jordan)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 7-5, PPG: 134.4, Streak: W2</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Securing a spot:</span> Has an outside shot at the division, but the real goal is making sure of a playoff spot. Once he's in, anything can happen, and that's the whole point.</div>
+            <div class="rank-team" contenteditable="true">DAMNNN Daniel!! (Matt)</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 8-5, PPG: 123.4, Streak: W1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Ja'Marr Chase is a top-five receiver in every major category this season. <span class="verdict">Bust:</span> De'Von Achane is hard to call a bust since he got hurt in Week 3, but he was the No. 3 pick in the draft, and Matt has struggled to find any consistency at running back ever since.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">6</span>
-          <span class="rank-move down">&#9660;1</span>
+          <span class="rank-move up">&#9650;1</span>
           <span>
-            <div class="rank-team" contenteditable="true">DAMNNN Daniel!! (Matt)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 7-5, PPG: 124.3, Streak: L1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Holding on:</span> Also has an outside chance at the division, but is mostly looking to lock up a playoff spot. A steady hand, and a healthy quarterback or two, wouldn't hurt.</div>
+            <div class="rank-team" contenteditable="true">Get Griddy With It (Nick)</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 7-6, PPG: 132.4, Streak: W1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Chuba Hubbard came out of nowhere to become the No. 2 fantasy running back, and he's tied for second in touchdowns. <span class="verdict">Bust:</span> Sam Darnold. He was supposed to be a strong QB2 but has barely been a top-25 quarterback, with just 12 touchdown passes this year, four of them in a single game.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">7</span>
-          <span class="rank-move flat">&#9679;</span>
+          <span class="rank-move down">&#9660;2</span>
           <span>
-            <div class="rank-team" contenteditable="true">Get Griddy With It (Nick)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 6-6, PPG: 130.6, Streak: L1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Needs help:</span> Doesn't control his own destiny. He needs wins, plus a Jordan or Matt loss, which means plenty of scoreboard watching and a lot of crossed fingers.</div>
+            <div class="rank-team" contenteditable="true">Jayden's Mambo No. 4s (Jordan)</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 7-6, PPG: 131.0, Streak: L1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Kenneth Walker is one of the best backs in the league when he's on the field, and even after missing three games, he's still top five in every major category. <span class="verdict">Bust:</span> Colston Loveland. A third-round pick who was supposed to have a breakout season, it never happened, and he's borderline unplayable.</div>
           </span>
         </li>
         <li class="rank-item">
@@ -947,8 +982,8 @@
           <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">The Idea of BO-lieve (Gembo)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 5-7, PPG: 114.3, Streak: W1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Needs it all:</span> Has to win out, get Nick to lose at least one of his next two, and see both Jordan and Matt lose out. Then he has to overtake them in total points. Slim, but the door isn't locked.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 6-7, PPG: 118.9, Streak: W2</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Jahmyr Gibbs is the top fantasy player by a wide margin and the main reason Gembo is still alive. <span class="verdict">Bust:</span> Jaylen Waddle. Woof. A third-round pick with just two touchdowns all season and only one game with more than five catches.</div>
           </span>
         </li>
         <li class="rank-item">
@@ -956,85 +991,142 @@
           <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">BRICKED4BRANDONAUBREY (Charlie)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 4-8, PPG: 125.6, Streak: L4</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">The spoiler:</span> Out of the playoffs and out of the top-pick race, but happy to wreck someone else's week. Nothing to lose and a lot of fun to be had, so watch out.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 5-8, PPG: 124.4, Streak: W1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Amon-Ra St. Brown has been the most consistent player on the roster, ranking third in receptions, fourth in touchdowns and fifth in total points. <span class="verdict">Bust:</span> MarShawn Lloyd. Charlie traded up in the second round to get him, and he never topped 40 rushing yards in a game, scored only two touchdowns and was released in November.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">10</span>
-          <span class="rank-move up">&#9650;2</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Breece Yourselves (Suekoff)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 2-10, PPG: 99.2, Streak: W1</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Top pick chase:</span> Battling Rebecca and Ross for the No. 1 pick, which is the rare race where finishing last is the goal. Every game from here matters, just in the opposite direction.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 2-11, PPG: 99.6, Streak: L1</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Rhamondre Stevenson has been the one reliable back all year, scoring eight touchdowns. <span class="verdict">Bust:</span> Omarion Hampton was the No. 4 overall pick, and he turned out to be another young running back who didn't deliver.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">11</span>
-          <span class="rank-move down">&#9660;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">The Hurts Locker (Rebecca)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 2-10, PPG: 107.1, Streak: L3</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Top pick chase:</span> Battling Suekoff and Ross for the No. 1 pick. Two weeks to lose gracefully and hold her spot at the front of the line.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 2-11, PPG: 107.1, Streak: L4</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Bryce Young has quietly climbed into the top 10 in both passing yards and passing touchdowns. <span class="verdict">Bust:</span> Justin Herbert. A dud of a season, with just eight touchdown passes against 13 interceptions.</div>
           </span>
         </li>
         <li class="rank-item">
           <span class="rank-num">12</span>
-          <span class="rank-move down">&#9660;1</span>
+          <span class="rank-move flat">&#9679;</span>
           <span>
             <div class="rank-team" contenteditable="true">Barking up the Wrong Tree (Ross)</div>
-            <div class="rank-lastyear" contenteditable="true">2026: 3-9, PPG: 100.6, Streak: L5</div>
-            <div class="rank-blurb" contenteditable="true"><span class="verdict">Top pick chase:</span> Battling Suekoff and Rebecca for the No. 1 pick. A little dignity is nice, but the first pick would be nicer.</div>
+            <div class="rank-lastyear" contenteditable="true">2026: 3-10, PPG: 99.6, Streak: L6</div>
+            <div class="rank-blurb" contenteditable="true"><span class="verdict">MVP:</span> Dak Prescott has been the No. 2 fantasy quarterback, ranking second in both passing yards and passing touchdowns. <span class="verdict">Bust:</span> Chase Brown was supposed to be a top back and never delivered. He hasn't topped 80 rushing yards in a game and has just three touchdowns.</div>
           </span>
         </li>
       </ol>
     </div>
 
-    <!-- ROW 2: Week 13 Matchups -->
+    <!-- ROW 2: Playoff Scenarios -->
     <div class="full-row">
-      <div class="flag red">Week 13 Matchups</div>
-      <div class="rank-blurb" style="margin-bottom:4px;" contenteditable="true">Week 13 is all division, all the time, and with two weeks left, almost every game has something real on the line. Division titles, first-round byes, the final playoff spots and even the No. 1 pick are all up for grabs. Here's how the six matchups shape up.</div>
-      <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true"><span class="verdict">Writer's Record:</span> 31-35 on the season (3-3 in Week 12).</div>
+      <div class="flag red">Playoff Scenarios</div>
+      <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true">With one week left, eight teams are still in the hunt for the final playoff spots, the division titles and the two first-round byes. Here is a look at the best and worst each team can hope for, and exactly how it could happen.</div>
+      <div class="scenario-grid">
+        <div class="scenario-card">
+          <h3 contenteditable="true">Unsolicited Dak Pics (Parker)</h3>
+          <div class="scenario-status" contenteditable="true">10-3 · Clinched playoff berth · Currently in a bye position</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> A division title, the No. 1 seed and a first-round bye. Either a win or a Justin loss clinches the division, and a win locks up the bye too. Even with a loss, he can still land the bye if Justin and Robby lose too. If Justin wins and Parker loses, Justin would have to outscore him by 28 to take the division.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> The No. 4 seed. That takes a Parker loss, a Justin win while outscoring him by 28 or more, and a Robby win while outscoring him by 7.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">Mahomes Depot (Borovay)</h3>
+          <div class="scenario-status" contenteditable="true">10-3 · Division champion · Currently in a bye position</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> A division title (already clinched), the No. 1 seed and a first-round bye. A win guarantees the bye, and so does a Robby loss. He also holds a 43-point lead in total points over the No. 2 team.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> The No. 3 seed, since the division is already his. That takes a loss, a Robby win, and Robby outscoring him by 50 points.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">Baker's Bunch (Robby)</h3>
+          <div class="scenario-status" contenteditable="true">9-4 · Clinched playoff berth · Leads the Bobbie Miles Division</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> A division title, the No. 1 seed and a first-round bye. A win or a Matt loss clinches the division, and even if Robby loses and Matt wins, Matt would have to outscore him by 115 points to take it. For a top-two seed and the bye, he needs a win, a Parker or Borovay loss, and to outscore Parker by 7 or Borovay by 50.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> The No. 3 seed. Matt would need to outscore him by 115 points to steal the division, which is highly unlikely, so a division title and a spot in the top three is all but assured.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">Fat JaMarcus Russell (Justin)</h3>
+          <div class="scenario-status" contenteditable="true">9-4 · Clinched playoff berth · Currently a wild card</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> A division title, the No. 2 seed and a first-round bye. He trails Borovay by 70 points, so jumping him in a record tiebreaker is unlikely. To get there, he needs a win and a Parker loss, plus outscoring Parker by 28 to overtake him in the division. If that happens and Robby loses, the No. 2 seed is his. If Robby wins, Justin has to outscore him by 21.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> The No. 4 seed. Even if Justin loses and Matt wins, Matt would have to outscore him by 91 points to overtake him.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">DAMNNN Daniel!! (Matt)</h3>
+          <div class="scenario-status" contenteditable="true">8-5 · Currently in playoff position as a wild card</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> The No. 5 seed. He hasn't clinched yet, but a win guarantees him a playoff spot, and so does a loss by either Nick or Jordan.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> He misses the playoffs. A Matt loss combined with wins by both Nick and Jordan would knock him out, since Jordan and Nick both hold the total-points tiebreaker over him.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">Get Griddy With It (Nick)</h3>
+          <div class="scenario-status" contenteditable="true">7-6 · Currently in playoff position as a wild card</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> The No. 5 seed. A win plus a Jordan or Matt loss guarantees him a spot. He can also get in if he and Jordan both lose, as long as Jordan doesn't outscore him by 18 or more.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> He misses the playoffs. A loss and a Jordan win knocks him out. Even a win may not be enough: if Matt wins and Jordan wins while outscoring Nick by 18 points, Jordan gets in on the total-points tiebreaker.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">Jayden's Mambo No. 4s (Jordan)</h3>
+          <div class="scenario-status" contenteditable="true">7-6 · Currently out of the playoff picture</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> The No. 5 seed. A win plus a Nick or Matt loss gets him in. If Nick wins, Jordan can still get in by winning too and outscoring Nick by 18 points. And even if both lose, he can make it by outscoring Nick by 18.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> He doesn't make the playoffs.</div>
+        </div>
+        <div class="scenario-card">
+          <h3 contenteditable="true">The Idea of BO-lieve (Gembo)</h3>
+          <div class="scenario-status" contenteditable="true">6-7 · Long shot</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Best case:</span> The No. 6 seed, and it's the longest of shots. Gembo needs a win, both Nick and Jordan to lose, and to outscore Nick by 176 points and Jordan by 158.</div>
+          <div class="rank-blurb" contenteditable="true"><span class="verdict">Worst case:</span> He doesn't make the playoffs.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 2: Week 14 Matchups -->
+    <div class="full-row">
+      <div class="flag red">Week 14 Matchups</div>
+      <div class="rank-blurb" style="margin-bottom:4px;" contenteditable="true">One week left, and every game on the board matters for something: division titles, first-round byes, the last playoff spots or the No. 1 pick. Here is how the final six matchups shape up.</div>
+      <div class="rank-blurb" style="margin-bottom:10px;" contenteditable="true"><span class="verdict">Writer's Record:</span> 36-36 on the season (5-1 in Week 13).</div>
       <div class="matchup-grid-2col">
         <div class="recap-minor">
-          <h3 contenteditable="true">Get Griddy With It vs The Hurts Locker</h3>
-          <p contenteditable="true">Nick's season comes down to this one. A win keeps him in the playoff picture, and the matchup is a friendly one on paper, with Rebecca sitting among the league's bottom teams. The formula is simple. Chuba Hubbard has been carrying the load with huge performances lately, but Josh Allen has to be Superman, and he hasn't looked like him in weeks. Then there's the quarterback question. Can Sam Darnold step back into the starting role and deliver? Nick needs it. Rebecca has her own motivation. Beating her younger brother and essentially knocking him out of the playoffs would be a sweet treat to cap a disappointing season. Nick has the stronger roster and the bigger stakes, and he can't afford to waste either.</p>
-          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Nick:</strong> Derrick Henry, Geno Smith. <strong>Rebecca:</strong> Breece Hall.</p>
+          <h3 contenteditable="true">Get Griddy With It vs Unsolicited Dak Pics</h3>
+          <p contenteditable="true">Brothers-in-law square off, and this is the No. 2 scoring team in the league against the No. 3, so it could easily be the highest-scoring game of the week. Parker has won nine straight, and a win would push him toward the division title and a first-round bye, but Nick is the one playing with his back against the wall. His receiving trio of Justin Jefferson, Drake London and Tetairoa McMillan is rolling, and Chuba Hubbard is having a monster season. Nick won the first meeting, too. Parker's Cowboys, Javonte Williams and George Pickens, are on bye, which leaves more weight on Christian McCaffrey, Jordan Love and Christian Watson. The team that needs it more gets it done.</p>
+          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Nick:</strong> Tyler Allgeier. <strong>Parker:</strong> Javonte Williams, George Pickens.</p>
           <div class="matchup-byline" contenteditable="true">— Colin Audible</div>
           <div class="editor-pick" contenteditable="true">Writer's Pick: Get Griddy With It</div>
         </div>
         <div class="recap-minor">
-          <h3 contenteditable="true">Jayden's Mambo No. 4s vs BRICKED4BRANDONAUBREY</h3>
-          <p contenteditable="true">Don't let the standings fool you, because there are no easy games in December. Charlie beat Jordan earlier this year, and with his own playoff hopes gone, he's free to play the spoiler with nothing to lose. We've seen what his team can do when it's rolling, and it can put up big points in a hurry. Jordan, meanwhile, can clinch a playoff spot with a win and a Nick loss. He should be getting Kenneth Walker back, and Walker, Bijan Robinson and the emerging Blake Corum make a trio that should scare every playoff team. Still, you can truly never count Charlie out. Isaiah Likely might give you 3 points or 25. Tony Pollard has had games under 4 and games over 35. Cam Ward has topped 22 in three of the last four. Charlie has the potential to be the highest-scoring team of the week or one of the bottom three, which is what makes this one so close.</p>
+          <h3 contenteditable="true">Baker's Bunch vs Jayden's Mambo No. 4s</h3>
+          <p contenteditable="true">Here comes another high-powered game. Robby can wrap up the Bobbie Miles Division with a win and is still chasing a first-round bye, while Jordan's entire season comes down to this one. Jordan has the firepower to make a run of it, with Kenneth Walker back and Bijan Robinson and Blake Corum behind him, and he's crossing his fingers that Jayden Daniels plays and makes it through a full game. But Trey McBride is on bye, and that could be his downfall. Robby has Joe Burrow, the league's best fantasy quarterback, and a team that should bounce back from a tough loss. Home stretch, big stakes, and Robby has the edge.</p>
+          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Jordan:</strong> Trey McBride.</p>
           <div class="matchup-byline" contenteditable="true">— Frank Lee Hurtz</div>
-          <div class="editor-pick" contenteditable="true">Writer's Pick: Jayden's Mambo No. 4s</div>
+          <div class="editor-pick" contenteditable="true">Writer's Pick: Baker's Bunch</div>
         </div>
         <div class="recap-minor">
-          <h3 contenteditable="true">Breece Yourselves vs The Idea of BO-lieve</h3>
-          <p contenteditable="true">Not the most exciting matchup on the board, but Gembo is still alive, and he draws Suekoff, who currently holds the No. 1 pick. Let's run the numbers on Gembo's playoff path, which is extremely unlikely but not yet impossible. He has to win his last two games. He needs both Matt and Jordan to lose out. He needs Nick to lose at least one of his next two. And he has to erase a 241-point total-points deficit to Jordan. Add it up and the odds are slim, but with Jahmyr Gibbs on the roster, who knows what's possible? Suekoff is coming off his second win of the year, which put his spot at No. 1 in the draft in jeopardy. He is still the frontrunner and should land in the top three, but a loss here would only lock in his hold on the top spot. Congratulations in advance, either way.</p>
-          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Gembo:</strong> Fernando Mendoza. <strong>Suekoff:</strong> Garrett Wilson, Tyler Warren, Jacoby Brissett.</p>
-          <div class="matchup-byline" contenteditable="true">— Ivana Blitz</div>
-          <div class="editor-pick" contenteditable="true">Writer's Pick: The Idea of BO-lieve</div>
-        </div>
-        <div class="recap-minor">
-          <h3 contenteditable="true">Unsolicited Dak Pics vs Fat JaMarcus Russell</h3>
-          <p contenteditable="true">The marquee matchup of the week. Both teams are 9-3, both have clinched, and the winner takes the driver's seat for the division title and a first-round bye. Parker enters on an eight-game heater, and Justin took the first meeting back in Week 1. Parker's formula is simple: Javonte Williams and Christian McCaffrey on the ground, then a bounce-back from Jordan Love through the air. How Love goes, Christian Watson goes. Justin has bigger questions. Does lightning strike twice with Joe Milton, or is he a one-hit wonder? Does Bhayshul Tuten return to lead the backfield? Jaxon Smith-Njigba is the constant, and as long as he suits up, Justin is in it. Tight game. Hot hand wins.</p>
-          <div class="matchup-byline" contenteditable="true">— Colin Audible</div>
-          <div class="editor-pick" contenteditable="true">Writer's Pick: Unsolicited Dak Pics</div>
-        </div>
-        <div class="recap-minor">
-          <h3 contenteditable="true">Baker's Bunch vs DAMNNN Daniel!!</h3>
-          <p contenteditable="true">Every season has its marquee afternoon, and this is the one. Robby can clinch the division with a win and keep pace in the chase for a first-round bye, but he'll have to walk into battle without his two starting running backs, Jonathan Taylor and Ashton Jeanty, both on bye. That leaves Ameer Abdullah and Auric Estime to carry the load. Yikes. Still, with Joe Burrow and Trevor Lawrence behind him, Robby always has a fighting chance. Across the aisle, Matt faces no such bye-week holes and needs only a win, plus a Nick loss, to book his ticket. His question marks are all under center. Watson is hurt, so Mason Rudolph will step in, and Brock Purdy is questionable. If Purdy plays, the day goes to Matt. If he doesn't, and Mac Jones has to take the snaps, well, Matt probably still wins.</p>
-          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Robby:</strong> Jonathan Taylor, Ashton Jeanty, Zay Flowers. <strong>Matt:</strong> None.</p>
-          <div class="matchup-byline" contenteditable="true">— Frank Lee Hurtz</div>
-          <div class="editor-pick" contenteditable="true">Writer's Pick: DAMNNN Daniel!!</div>
-        </div>
-        <div class="recap-minor">
-          <h3 contenteditable="true">Barking up the Wrong Tree vs Mahomes Depot</h3>
-          <p contenteditable="true">Borovay comes in off a surprising loss and still has a top-seed lock to chase. The division is already his, and a win here would be a big step toward the No. 1 seed. The problem is the injury report, which is heavy at quarterback. With Tyler Shough hurt and Aaron Rodgers cut, who does Borovay turn to at Super Flex? And with Brock Bowers on bye, where does he go at tight end? Not the questions he wanted to be answering this late in the season. It is still a very good team, but other areas will have to pick up the slack. Ross has lost five straight and is already looking ahead to next year after a long, injury-filled season. He does have a shot at the top pick, if he's interested in that sort of thing. He can't knock Borovay out of the playoffs, but he can play spoiler to the quest for the top seed. The model still likes the favorite.</p>
-          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Borovay:</strong> Brock Bowers. <strong>Ross:</strong> Braelon Allen, Anthony Richardson.</p>
+          <h3 contenteditable="true">Breece Yourselves vs Mahomes Depot</h3>
+          <p contenteditable="true">Let's keep this one simple. Borovay owns the division, sits in the driver's seat for the No. 1 seed and a first-round bye, and leads the league in total points. Suekoff is playing for something too, though it's a strange kind of something. He is already locked into a top-3 pick, and a loss only strengthens his case for No. 1, so he has every reason to lose and look good doing it. Borovay's quarterback room is thin, with Tyler Shough hurt, Aaron Rodgers gone and Kedon Slovis on bye, and CeeDee Lamb is out this week too, but this team keeps winning anyway. The model says Borovay.</p>
+          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Borovay:</strong> CeeDee Lamb, Kedon Slovis.</p>
           <div class="matchup-byline" contenteditable="true">— Ivana Blitz</div>
           <div class="editor-pick" contenteditable="true">Writer's Pick: Mahomes Depot</div>
+        </div>
+        <div class="recap-minor">
+          <h3 contenteditable="true">Fat JaMarcus Russell vs The Hurts Locker</h3>
+          <p contenteditable="true">Justin finally has his best team available. Bhayshul Tuten and Travis Etienne are healthy, and the backfield is as deep as it has been all year. Jaxon Smith-Njigba is coming off his worst game of the season, but that was an outlier, not a trend, and Caleb Williams is humming. Justin still has a shot at the division and a first-round bye, and the best way to get there is to take care of his own business first. Rebecca has little to play for beyond pride, and she stays in the running for the No. 1 pick no matter what happens here. Justin rolls.</p>
+          <div class="matchup-byline" contenteditable="true">— Colin Audible</div>
+          <div class="editor-pick" contenteditable="true">Writer's Pick: Fat JaMarcus Russell</div>
+        </div>
+        <div class="recap-minor">
+          <h3 contenteditable="true">DAMNNN Daniel!! vs BRICKED4BRANDONAUBREY</h3>
+          <p contenteditable="true">Matt walks into the final week with his playoff fate still in his own hands, and he has leaned heavily on three players to get here. Brock Purdy, Bucky Irving and Ja'Marr Chase have propped up this team all year, and without them the roster would look very different. Charlie, meanwhile, has no playoff hopes of his own, which makes him the most dangerous kind of opponent. He played the spoiler beautifully against Jordan last week, and Cam Ward, Kirk Cousins, Jonah Coleman and Amon-Ra St. Brown give him a lineup that can score with anyone. Throw in Isaiah Likely, who always has a chance to go off, and it's a dangerous group. I see him doing it again. Here's a bold pick: Charlie wins and knocks Matt out of the playoffs.</p>
+          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Charlie:</strong> Brandon Aubrey.</p>
+          <div class="matchup-byline" contenteditable="true">— Frank Lee Hurtz</div>
+          <div class="editor-pick" contenteditable="true">Writer's Pick: BRICKED4BRANDONAUBREY</div>
+        </div>
+        <div class="recap-minor">
+          <h3 contenteditable="true">The Idea of BO-lieve vs Barking up the Wrong Tree</h3>
+          <p contenteditable="true">Let's be honest about Gembo's chances. He needs to win and needs a whole lot of help, which is less a path than a prayer. Still, he did post the highest score of the week, and Jahmyr Gibbs is capable of just about anything, provided he suits up. Gibbs is questionable with an ankle injury and did not practice this week. If he sits, Gembo has no chance of getting the points he needs, and that was slim to begin with. Ross, meanwhile, has been the lowest-scoring team in the league again and again. He's also in the running for the No. 1 pick, so a loss suits him just fine. Gembo takes it, even if the math doesn't.</p>
+          <p contenteditable="true" style="margin-top:8px;"><strong>Bye Week Players:</strong> <strong>Ross:</strong> Dak Prescott.</p>
+          <div class="matchup-byline" contenteditable="true">— Ivana Blitz</div>
+          <div class="editor-pick" contenteditable="true">Writer's Pick: The Idea of BO-lieve</div>
         </div>
       </div>
     </div>
@@ -1044,21 +1136,21 @@
       <div class="ad-row">
         <div class="ad-box">
           <div class="ad-label">Advertisement</div>
-          <div class="ad-headline" contenteditable="true">Clinch &amp; Chill Spa™</div>
-          <div class="ad-body" contenteditable="true">Playoff berth secured? Unwind with our full-service pamper package. Hot towels, cold drinks and zero stress until the postseason.</div>
-          <div class="ad-tag" contenteditable="true">Not available to anyone still sweating the tiebreaker.</div>
+          <div class="ad-headline" contenteditable="true">Bye Week Buffet™</div>
+          <div class="ad-body" contenteditable="true">Skip the first round, skip the line. All-you-can-rest for the top two seeds. Everyone else, please take a number.</div>
+          <div class="ad-tag" contenteditable="true">Seating determined in Week 14.</div>
         </div>
         <div class="ad-box">
           <div class="ad-label">Advertisement</div>
-          <div class="ad-headline" contenteditable="true">Last Two Seats Café™</div>
-          <div class="ad-body" contenteditable="true">Four teams, two seats. Reservations are recommended and tiebreakers are required. Walk-ins will be seated by total points.</div>
-          <div class="ad-tag" contenteditable="true">Dress code: must have points.</div>
+          <div class="ad-headline" contenteditable="true">Scoreboard Watchers Anonymous™</div>
+          <div class="ad-body" contenteditable="true">Rooting against your friends this week? You're not alone. Meetings are held at every kickoff.</div>
+          <div class="ad-tag" contenteditable="true">Snacks provided. Hope not.</div>
         </div>
         <div class="ad-box">
           <div class="ad-label">Advertisement</div>
-          <div class="ad-headline" contenteditable="true">Wait Till Next Year Outlet™</div>
-          <div class="ad-body" contenteditable="true">Eliminated? Everything must go. Gently used hopes, slightly bruised dreams and one cracked season outlook.</div>
-          <div class="ad-tag" contenteditable="true">Draft position sold separately.</div>
+          <div class="ad-headline" contenteditable="true">Mock Draft Mania™</div>
+          <div class="ad-body" contenteditable="true">The No. 1 pick is on the line, and three teams are racing to the bottom. Grab a seat and watch the chaos.</div>
+          <div class="ad-tag" contenteditable="true">Losing has never looked this good.</div>
         </div>
       </div>
     </div>
@@ -1089,8 +1181,8 @@
     <div class="full-row">
       <div class="flag">This Week in League History</div>
       <div class="history-box">
-        <h4 contenteditable="true">The Worst Season in League History</h4>
-        <p contenteditable="true"><span class="history-year">0-13:</span> <span contenteditable="true">With the race for the No. 1 pick heating up, it's worth remembering that things can always be worse. Much worse. In 2018, Nate stumbled through all 13 games without a single win, a 0-13 campaign that remains the only winless season in league history. Not even the worst of this year's cellar dwellers has come close. Nate walked away after that season and never came back.</span></p>
+        <h4 contenteditable="true">Parker Joins Justin in the Back-to-Back Double-Digit Club</h4>
+        <p contenteditable="true"><span class="history-year">2022 &amp; 2023:</span> <span contenteditable="true">For years, Justin stood alone as the only manager in league history to win double-digit games in back-to-back seasons, and he did it in 2022 and 2023. That changed this week. Parker's Week 13 win gave him his 10th of the year, following up last season's double-digit finish and making him the second member of the club. And he still has one more game to pad the total.</span></p>
       </div>
     </div>
 
@@ -1099,35 +1191,35 @@
       <div class="flag">Classifieds</div>
       <div class="classifieds-grid">
         <div class="classified-ad">
-          <div class="cat" contenteditable="true">Wanted: Miracle</div>
-          <p contenteditable="true">Seeking a miracle, or a small string of them. Applicant's playoff hopes are incredibly slim but still technically alive. Must be available Weeks 13 and 14. Gembo accepts help from any source, including the football gods.</p>
+          <div class="cat" contenteditable="true">For Sale</div>
+          <p contenteditable="true">Barely used 2026 season. Extensive injury history, dignity optional. Seller is already looking ahead to next year and will entertain any keeper-related offers.</p>
         </div>
         <div class="classified-ad">
-          <div class="cat" contenteditable="true">Contest: Race to the Bottom</div>
-          <p contenteditable="true">Two finalists remain for the No. 1 pick. Rebecca brings a proven record of losing. Suekoff has the talent to match but keeps winning games, which hurts his application. Final interviews are Week 14.</p>
+          <div class="cat" contenteditable="true">Wanted</div>
+          <p contenteditable="true">Lucky charm, four-leaf clover or any form of divine intervention. Applicant has the longest odds in the league and isn't afraid to say so. Must be comfortable with a lot of tiebreakers. Gembo believes.</p>
         </div>
         <div class="classified-ad">
-          <div class="cat" contenteditable="true">Wanted: One Win</div>
-          <p contenteditable="true">Desperate and out of options. Will accept a win of any size, from any opponent, by any scoring method. Preferably one that includes a Josh Allen touchdown. No refunds. Nick needs it by Week 14.</p>
+          <div class="cat" contenteditable="true">Personals</div>
+          <p contenteditable="true">Three teams, one dream: the No. 1 pick. Must enjoy long walks to the bottom of the standings and a complete lack of firepower. Rebecca, Suekoff and Ross are all swiping right.</p>
         </div>
         <div class="classified-ad">
-          <div class="cat" contenteditable="true">Help Wanted: Quarterback</div>
-          <p contenteditable="true">Two playoff teams seek a late-season QB. Must have a healthy shoulder, a roster spot and a pulse. Waiver wire experience is a plus. Matt and Borovay are both hiring immediately.</p>
+          <div class="cat" contenteditable="true">Services Offered</div>
+          <p contenteditable="true">Professional spoiler for hire. Eliminated, unbothered and available for one more week. Will ruin your playoff plans quickly and discreetly. Matt, you might want to check your calendar.</p>
         </div>
         <div class="classified-ad">
-          <div class="cat" contenteditable="true">Musical Chairs</div>
-          <p contenteditable="true">Four teams, two first-round byes, and the music is about to stop. Justin, Parker, Robby and Borovay are all 9-3 and all eyeing the same two seats. Spectators welcome. Seat-stealing encouraged.</p>
+          <div class="cat" contenteditable="true">Lost &amp; Found</div>
+          <p contenteditable="true">One No. 1 seed, last seen near Parker and Borovay, though Robby and Justin swear they saw it first. Finder's reward is a first-round bye. Please inquire at the nearest scoreboard.</p>
         </div>
         <div class="classified-ad">
           <div class="cat" contenteditable="true">Public Notice</div>
-          <p contenteditable="true">Reminder from the Commissioner's Office: the trade deadline has passed. Whatever roster you have is the roster you have.</p>
+          <p contenteditable="true">Reminder from the Commissioner's Office: Week 14 is the final week of the regular season. Set your lineups early, and check the injury report twice.</p>
         </div>
       </div>
       <div class="classifieds-note" contenteditable="true">Want your own ad in next week's Classifieds? Message the Commissioner's Office to get it in the next edition.</div>
     </div>
 
     <div class="masthead-footer" contenteditable="true">
-      The Benchwarmer's Bulletin &middot; Week 12 Edition &middot; League of Extraordinary Devils &middot; All grades unofficial until pads come on &middot; No refunds, no excuses, no mercy
+      The Benchwarmer's Bulletin &middot; Week 13 Edition &middot; League of Extraordinary Devils &middot; All grades unofficial until pads come on &middot; No refunds, no excuses, no mercy
     </div>
 
   </div>
